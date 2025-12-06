@@ -1,0 +1,26 @@
+:root {--pixel_color:grey} /* цвет неактивного пикселя */
+* {
+    color: blue;
+}
+
+div.tableau {
+    background-color: #ffffff;
+    padding: 10px;
+ 
+}
+
+div.line {
+    display: flex;
+}
+
+div.pixel {
+    height: 60px;
+    width: 60px;
+    background-color: var(--pixel_color);
+    border: 1px solid blue;
+    margin: 1px;
+}
+
+#mytxt {
+    width: 250px;
+}

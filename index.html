@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="javascr.css">
+
+</head>
+<body>
+
+    <!-- // 1. создаем функцию, которая вызывается в форме после submit и сохраняет в локальное хранилище строку, введенную пользователем -->
+    <script> /* эту функцию пришдось запихать сюда, т.к. иначе она не срабатывает... */ 
+    function myalert(el) {
+        let txt=el.inputedtxt.value;
+        window.localStorage.setItem('ввод_пользователя', txt)
+    }    
+    </script>
+
+    <form action="" onsubmit="myalert(this)">
+        <label for="mytxt">Введите текст для бегущей строки</label> <br>
+        <input id="mytxt" name="inputedtxt" type="text" placeholder="Заглавные русские! П Р А С Т Н Я">
+        <button type="submit">нажми после ввода </button> <br>
+        <button type="reset" >очистить</button>
+    </form>
+
+<!-- создадим 5 блоков - будущие линии элемнтов элементы светового табло -->
+<div class="tableau">
+    <div class="line" id="fst_line"></div>
+    <div class="line" id="snd_line"></div>
+    <div class="line" id="trd_line"></div>
+    <div class="line" id="four_line"></div>
+    <div class="line" id="five_line"></div>
+    
+</div>
+
+<script src="myscript.js" type="module"></script>
+</body>
+</html>
